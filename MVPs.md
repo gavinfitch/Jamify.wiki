@@ -12,6 +12,7 @@ Jamify allows users to upload, view/listen to, and delete songs, create, view, u
 ## 2. Songs
 * Logged-in users can upload songs to the database.
 * Logged-in users can continuously listen to songs while navigating the site.
+* Logged-in users can add songs to their library.
 * Logged-in users can update the songs they've uploaded.
 * Logged-in users can delete the songs they've uploaded.
 
