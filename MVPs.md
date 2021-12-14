@@ -1,4 +1,4 @@
-# Jamify
+# MVPs
 
 Jamify allows users to upload, view/listen to, and delete songs, create, view, update, and delete playlists, search for songs, follow and unfollow other users, as well as follow and unfollow other user's playlists.
 
