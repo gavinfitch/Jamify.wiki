@@ -1,130 +1,117 @@
 # User Stories
 
-## Sign Up
-* As an unregistered user, I want to be able to sign up for the website via a sign-up form.
-	* When I'm on the '/register' page:
-		* I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
-		* I would like the website to log me in upon successful completion of the sign-up form.
-			* So that I can seamlessly access the site's functionality
-* When I enter invalid data on the sign-up form:
-	* I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-		* So that I can try again without needing to refill forms I entered valid data into.
+# User auth:
+
+## Sign up
+* As an unregistered user, I want to be able to sign up for the site using a signup form.
+	* When I'm on the '/signup' page:
+		* I would like to be able to enter my full name, username, email address, and preferred password via a clearly laid out form.
+                * I would like to be able up upload a profile photo from the signup form.
+		* I would like the site to log me in upon successful completion of the sign-up form.
+	
+* When I enter invalid data on the signup form:
+	* I would like the site to inform me of the validations I failed to pass, and repopulate the form with my valid entries, with the exception of my password.
 
 ## Log in
-* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-	* When I'm on the `/login` page:
-		* I would like to be able to enter my email and password on a clearly laid out form.
-		* I would like the website to log me in upon successful completion of the log-in form.
-			* So that I can seamlessly access the site's functionality
-* When I enter invalid data on the log-in form:
-	* I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-		* So that I can try again without needing to refill forms I entered valid data into.
+* As a registered user, I want to be able to log in to the site using a login form.
+	* When I'm on the '/login' page:
+		* I would like to be able to enter my email and password via a clearly laid out form and have the site log me in upon successful completion.
 
-## Demo User
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-	* When I'm on either the `/signup` or `/login` pages:
-		* I can click on a Demo User button to log me in and allow me access as a normal user.
-			* So that I can test the site's features and functionality without needing to stop and enter credentials.
+* When I enter invalid data on the login form:
+	* I would like the site to inform me of the validations I failed to pass, and repopulate the form with my valid entries, with the exception of my password.
 
-## Log Out
-* As a logged-in user, I want to log out via an easy to find log out button on the navigation bar.
+## Guest user
+* I would like an easy to find and clearly labeled button on the '/login' page that allows me full access to the site without actually having to log in or sign up.
+	* When I'm on the '/login' page:
+		* I can click on a 'Log in as Guest' button and be allowed the same access as a logged-in user.
+
+## Log out
+* As a logged-in user, I want to be able to log out via an easy to find and clearly labeled 'Log out' button.
 	* While on any page of the site:
-		* I can log out of my account and be redirected to a page displaying recent questions.
-			* So that I can easily log out to keep my information secure.
+		* I can log out of my account and be redirected to the '/login' page.
 
-# Posts
+# Songs:
 
-## Post Posts
-* As a logged in user, I want to be able to post new Posts.
-	* When I'm on the `/new_image` page:
-		* I can post a new Image and add a caption to the Image.
-			* So that I can share Posts with any Users.
+## Upload songs
+* As a logged in user, I want to be able upload songs via a clean and intuitive upload form.
+	* When I'm on the '/songs/new' page:
+		* I can upload a song via a file input, add a song title, an optional album name, and an artist name, as well as upload an optional album cover via a second file input.
 
-## Viewing Posts
-* As a logged in or logged out user, I want to be able to view a selection of the most recent Posts.
-	* When I'm on the `/posts` page:
-		* I can view all Posts posted by Users.
-			* So that I can view and interact with the Posts that were posted by other users.
-* As a logged out user, I want to be able to view a specific Image and its associated Comments and Likes.
-	* When I'm on the `/posts/:id` page:
-		* I can view the content Image, as well as the associated Comments and Likes.
-		* So that I can view the Image and Comments/Likes.
-		
-* As a logged in user, I want to be able to view a specific Image and its associated Comments and Likes.
-	* When I'm on the `/posts/:id` page:
-		* I can view the content of the Image, as well as the associated Posts and Likes.
-			* So that I can view and interact with the Image by adding my own Comments or Liking an Image.
+## View/listen to songs
+* As a logged in user, I want to be able to view as well as listen to all uploaded songs.
+	* When I'm on the homepage:
+		* I can view and listen to all songs posted by myself, as well as other users.
 
-## Updating Posts
-* As a logged in user, I want to be able to edit my Posts by clicking an Edit button associated with the Image anywhere that Image appears.
-	* When I'm on the `/posts`, `/posts/:id`, or `/users/:id/posts` pages:
-		* I can click "Edit" to make permanent changes to captions on Posts that I have posted.
-			* So that I can fix any errors I make in my caption.
+## Update songs
+* As a logged in user, I want to be able to update the song title, album name, artist name, and album cover of songs I have uploaded via a clean, intuitive, and easy to find form.
+	* When I'm on any page that displays songs:
+		* I can click an "Edit" button and be redirected to a form to update the specified song.
 
-## Deleting Posts
-* As a logged in user, I want to be able to delete my Posts by clicking a Delete button associated with the Image anywhere that Image appears.
-	* When I'm on the `/posts`, `/posts/:id`, or `/users/:id/posts` pages:
-		* I can click "Delete" to permanently delete an Image I have posted.
-			* So that when I realize I shouldn't have publicly said something, I can easily remove it.
+## Delete songs
+* As a logged in user, I want to be able to delete songs I have uploaded via an easy to find delete button.
+	* When I'm on any page that displays songs:
+		* I can click a "Delete" button, which will display a confirmation modal, and if confirmed, permanently delete any song I have uploaded.
 			
-# Comments
+# Library/playlists
 
-## Create Comments
+## Create playlists
+* As a logged in user, I want to be able create playlists via a clean and intuitive modal.
+	* From the 'new playlist' modal:
+		* I can specify a playlist title, as well as upload an optional cover photo.
 
-* As a logged in user, I want to be able to post new Comments on Posts.
-	* When I'm on the `/posts/:id` page:
-		* I can write and submit a new Comment.
-			* So that I can post a Comment on a specific Image.
+## View playlists
+* As a logged in user, I want to be able to view my playlists as well as other user's playlists.
+	* When I'm on the homepage:
+		* I can view and listen to my own playlists.
+        * When I'm on the users/:id page:
+                * I can view and listen to the specified user's playlists.
 
-## Viewing Comments
+## Update/add songs to playlists/library
+* As a logged in user, I want to be able to add songs to my library or any of my playlists via an easy to find "Add" button next to any song.
+	* When I'm on any page that displays song:
+		* I can click an "Add" button, and will be displayed a dropdown menu containing 'library', as well as a list of my playlists. Once a my library or a playlist is selected the specified will be added to the my library/playlist.
 
-* As a logged out user, I want to be able to view a specific Image and its associated Comments.
-	* When I'm on the `/posts/:id` page:
-		* I can view the Image, as well as the associated Comments.
-			* So that I can read the Comments from other users.
-* As a logged in user, I want to be able to view a specific Image and its associated Comments.
-	* When I'm on the `/posts/:id` page:
-		* I can view the content of the Image, as well as the associated Comments.
-			* So that I can read the Comments from other users, and add my own Comment.
+* As a logged in user, I want to be able to remove songs from my library or any of my playlists via an easy to find "Remove" button next to any song displayed in the library/playlist.
+	* When I'm on the 'playlist/:id' or 'users/:id/library' pages:
+		* I can click a "Remove" button, and remove the specified song from the library/playlist.
 
-## Updating Comments
-* As a logged in user, I want to be able to edit my Comments by clicking an Edit button associated with the Comment.
-	* When I'm on the `/posts/:id` or `/users/:id/posts` pages:
-		* I can click "Edit" to make permanent changes to the Comment I have posted.
-			* So that I can fix any errors I make in my Comments.
+* As a logged in user, I want to be able to update the title, as well as the cover photo of any playlist I've created.
+	* When I'm on the playlists/:id page of any playlist I've created:
+		* I can click an "Edit" button and be redirected to a form to update the specified playlist.
 
-## Deleting Comments
-* As a logged in user, I want to be able to delete my Comments by clicking a Delete button associated with the Comment.
-	* When I'm on the `/posts/:id` or `/users/:id/posts` pages:
-		* I can click "Delete" to permanently delete a Comment I have posted.
-			* So that when I realize I shouldn't have publicly said something, I can easily remove it.
-# Likes
+## Delete playlists
+* As a logged in user, I want to be able to delete playlists I have created via an easy to find delete button.
+	* When I'm on the playlists/:id page of any playlist I've created:
+		* I can click a "Delete" button, which will display a confirmation modal, and if confirmed, permanently delete any playlist I have created.
 
-## Create Likes
-* As a logged in user, I want to be able to submit a Like on an Image.
-	* When I'm on the `/posts/:id` page:
-		* I can click a "Like" button to Like a certain Image.
-			* So that I can show a User that I Like their Image.
 
-## Deleting/Updating Likes
-* As a logged in user, I want to be able to delete my Likes by clicking the Like button associated with the Image that I have previously Liked.
-	* When I'm on the `/posts/:id` page:
-		* I can click "Like" again to permanently delete/update a Like previously submitted.
-			* So that when I realize I shouldn't have publicly Liked something, I can easily remove it.
+# Search
 
-# Following
+## Search for songs
+* As a logged in user, I want to be able to search for songs via an easy to find search bar.
+	* When I'm on the '/search' page:
+		* I can enter a song title, album name, or artist name, and be displayed songs that contain the specified search term.
 
-## View Follows
-* As a logged in user, I want to be able to view other Users that I am Following and their Posts.
-	* When I'm on the `/users/:id` page:
-		* I can see a list of other Users that I am Following.
-			* So that I can see all the Users that I am Following, and a feed of their Posts.
+# Follow playlists
 
-## Create a Follow (Follow a User)
-* As a logged in user, I want to be able to Follow a User to stay up-to-date with them and the Posts they post.
-	* I can click a "Follow" button to Follow a certain User.
-		* So that I can show a User that I am Following them, and see a feed of their Posts.
+## View follows
+* As a logged in user, I want to be able to view playlists that I follow.
+	* When I'm on my homepage page:
+		* I can see a list of the playlists I follow. If I click any of the playlists I will be redirected to the 'playlists/:id' page of the specified playlist.
 
-## Delete a Follow
-* As a logged in user, I want to be able to un-Follow a User to stop seeing Posts they post.
-	* I can click a "Follow" button again to un-Follow a certain User that I am currently Following.
+## Follow a playlist
+* As a logged in user, I want to be able to follow any playlist created by other users.
+	* When I'm on my 'playlist/:id' page:
+		* I can click a follow/unfollow button and have the playlist added/removed from my 'Followed Playlists' list.
+
+# Follow users
+
+## View follows
+* As a logged in user, I want to be able to view users that I follow.
+	* When I'm on my profile page:
+		* I can see a list of the I can see a list of users follow. If I click any of the user's usernames or thumbnails I will be redirected to the 'users/:id' page of the specified user.
+
+## Follow a user
+* As a logged in user, I want to be able to follow any other user.
+	* When I'm on a user's 'users/:id' page:
+		* I can click a follow/unfollow button and have the user added/removed from my 'Following' list.
