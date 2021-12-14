@@ -9,16 +9,16 @@
                 * I would like to be able up upload a profile photo from the signup form.
 		* I would like the site to log me in upon successful completion of the sign-up form.
 	
-        * When I enter invalid data on the signup form:
-	        * I would like the site to inform me of the validations I failed to pass, and repopulate the form with my valid entries, with the exception of my password.
+* When I enter invalid data on the signup form:
+        * I would like the site to inform me of the validations I failed to pass, and repopulate the form with my valid entries, with the exception of my password.
 
 ## Log in
 * As a registered user, I want to be able to log in to the site using a login form.
 	* When I'm on the '/login' page:
 		* I would like to be able to enter my email and password via a clearly laid out form and have the site log me in upon successful completion.
 
-        * When I enter invalid data on the login form:
-	        * I would like the site to inform me of the validations I failed to pass, and repopulate the form with my valid entries, with the exception of my password.
+* When I enter invalid data on the login form:
+	* I would like the site to inform me of the validations I failed to pass, and repopulate the form with my valid entries, with the exception of my password.
 
 ## Guest user
 * I would like an easy to find and clearly labeled button on the '/login' page that allows me full access to the site without actually having to log in or sign up.
