@@ -1,1 +1,1 @@
-![Database schema](https://jamify.s3.us-west-2.amazonaws.com/utils/Jamify_dbSchema.png)
+https://jamify.s3.us-west-2.amazonaws.com/utils/Jamify_dbSchema.png
